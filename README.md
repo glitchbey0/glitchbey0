@@ -1,14 +1,4 @@
-<div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=26&duration=3500&pause=1200&color=FFFFFF&center=true&vCenter=true&width=650&lines=Yusuf+Ziya+Hop;Developer;Building.+Exploring.+Learning." alt="Typing SVG" />
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=2&section=header" width="100%" />
-
-</div>
-
-<br/>
 
 <div align="center">
 
