@@ -2,7 +2,7 @@
 
 <div align="center">
 
-# Yusuf Ziya Hop
+# 👋 Hi, I'm Yusuf Ziya Hop
 
 <sub>Developer · Technology Enthusiast · Explorer</sub>
 
@@ -10,18 +10,18 @@
 
 ---
 
-### About
+### 🧑‍💻 About Me
 
 I'm interested in technology, infrastructure and networking. I enjoy exploring new technologies, experimenting with ideas and using AI to bring projects to life.
 
 - 🌐 Exploring infrastructure, networking and web technologies
 - 🐧 Interested in Linux and container technologies
-- 🤖 Building and experimenting with AI-assisted development
-- 📚 Always learning something new
+- 🤖 Using AI to build, explore and bring ideas to life
+- 📚 Always learning and experimenting with new technologies
 
 ---
 
-### Technologies
+### ⚡ Technologies & Tools
 
 <div align="center">
 
@@ -31,24 +31,24 @@ I'm interested in technology, infrastructure and networking. I enjoy exploring n
 
 ---
 
-### Contact
+### 🌐 Connect With Me
 
 <div align="center">
 
 <a href="mailto:glitchbey@proton.me">
-<img src="https://img.shields.io/badge/Email-FFFFFF?style=for-the-badge&logo=protonmail&logoColor=000000" />
+<img src="https://img.shields.io/badge/Email-glitchbey%40proton.me-7C3AED?style=for-the-badge&logo=protonmail&logoColor=white" />
 </a>
 
 <a href="https://www.instagram.com/yusufhox">
-<img src="https://img.shields.io/badge/Instagram-FFFFFF?style=for-the-badge&logo=instagram&logoColor=000000" />
+<img src="https://img.shields.io/badge/Instagram-yusufhox-E4405F?style=for-the-badge&logo=instagram&logoColor=white" />
 </a>
 
 <a href="https://discord.com/users/1476654267766018230">
-<img src="https://img.shields.io/badge/Discord-FFFFFF?style=for-the-badge&logo=discord&logoColor=000000" />
+<img src="https://img.shields.io/badge/Discord-Connect-5865F2?style=for-the-badge&logo=discord&logoColor=white" />
 </a>
 
 <a href="https://github.com/glitchbey0">
-<img src="https://img.shields.io/badge/GitHub-FFFFFF?style=for-the-badge&logo=github&logoColor=000000" />
+<img src="https://img.shields.io/badge/GitHub-glitchbey0-181717?style=for-the-badge&logo=github&logoColor=white" />
 </a>
 
 </div>
@@ -65,6 +65,6 @@ I'm interested in technology, infrastructure and networking. I enjoy exploring n
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0D1117&height=100&section=footer" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,100:F97316&height=120&section=footer" width="100%" />
 
 </div>
